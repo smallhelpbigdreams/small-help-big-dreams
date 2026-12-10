@@ -2,33 +2,50 @@
 
 **Small Contributions. Big Possibilities.**
 
-An independent project exploring how modest support can create practical opportunities for learning, technology, and personal progress.
+An independent personal initiative exploring how clearly described support could contribute to personal stability and practical access to technology.
 
-## Project goals
+## What this project is
 
-1. Build a transparent, clearly documented support initiative.
-2. Work toward obtaining a capable computer for practical AI, software, and technology projects.
-3. Publish progress, decisions, and financial information responsibly.
+The initiative has two distinct goals:
 
-## Transparency first
+1. Explore transparent personal support intended to improve the founder's financial stability.
+2. Work toward suitable computer equipment for practical AI, software and technology development.
 
-This is an independent personal initiative, not a registered charity or a claim of tax-deductible giving. No contributions are being solicited through this repository at this stage. Any future support method will be published only after legal, platform, and security checks. If contributions are enabled later, their intended uses, received amounts, expenses, and remaining balances will be reported separately and clearly.
-
-The project will distinguish between personal support and technology-related funding. No payment address or account details should be treated as valid unless published on the official project website with supporting transparency information.
+These purposes must remain separately described and separately accounted for. The project is not a registered charity or nonprofit, and it does not claim tax-deductible status.
 
 ## Current status
 
-**Planning and documentation.** The website, lawful support options, and technology budget are being prepared. No fundraising payment channel is live yet.
+The public website and core documentation are published. **No payment channel is active and this website is not accepting contributions.** No wallet address, bank details or payment link is provided. Legal, platform, tax, privacy and security checks must be completed before any future support method is considered.
+
+No funding target or equipment price is published yet. Targets should be supported by evidence and explained before any request for support is made.
+
+## Website
+
+- Home: `index.html`
+- About: `about.html`
+- Transparency: `transparency.html`
+- Roadmap: `roadmap.html`
+- Shared styling: `css/style.css`
+
+The site is a lightweight static website hosted with GitHub Pages. It uses no payment scripts or tracking code. A web font is requested from Google Fonts; system fonts remain the fallback.
+
+## Principles
+
+- Be explicit about facts, plans, estimates and unknowns.
+- Keep personal-support and technology-related records separate.
+- Protect personal identity and sensitive information.
+- Publish material changes and appropriate supporting evidence.
+- Do not imply charitable registration, tax benefits, endorsements or approvals that do not exist.
+- Do not enable payments until relevant legal, provider and security checks are complete.
+
+## Contributing to the code
+
+Suggestions and improvements to the website are welcome through GitHub issues or pull requests. Code contributions do not constitute financial contributions.
 
 ## Repository
 
-- `index.html` — project landing page
-- `about.html` — project background and principles
-- `transparency.html` — financial disclosure policy
-- `roadmap.html` — staged development plan
-- `css/style.css` — shared styles
-- `docs/` — project reference documents
+https://github.com/smallhelpbigdreams/small-help-big-dreams
 
-## Contact
+## Disclaimer
 
-A public contact method will be added after it is configured and tested. No personal identifying information is published in this repository.
+This repository documents an independent personal initiative. It is not legal, tax or financial advice, and it is not an invitation to send money. Any future support process will be described separately after appropriate review.

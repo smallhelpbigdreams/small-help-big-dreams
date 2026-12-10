@@ -1,14 +1,19 @@
-# Roadmap
+# Project Roadmap
 
-1. Finalize project definition and disclosure principles.
-2. Create and maintain the public GitHub repository.
-3. Build the initial website structure.
-4. Establish the visual identity.
-5. Prepare a founder story that protects personal privacy.
-6. Define realistic goals, budgets, and evidence requirements.
-7. Review legal, tax, sanctions, and platform eligibility for possible support methods.
-8. Evaluate payment methods and wallet security; enable none before verification.
-9. Test and publish the website.
-10. Begin appropriate outreach and regular transparent reporting.
+## Published foundation
+1. Define project goals, boundaries and public language.
+2. Create the public GitHub repository and core documentation.
+3. Publish the initial static website and transparency principles.
 
-Current phase: initial documentation and website foundation.
+## Preparation
+4. Improve public presentation, accessibility and mobile experience.
+5. Define evidence-based targets: a realistic computer specification and cost estimate, and a separately explained personal-support target.
+6. Review relevant laws, jurisdictions, sanctions, tax questions, privacy obligations and platform eligibility.
+
+## Conditional future work
+7. Evaluate secure and lawful contribution methods. Do not publish a payment route until verified.
+8. Test the website, disclosures, privacy and reporting process.
+9. Begin appropriate outreach only when goals and eligibility can be clearly explained.
+10. Publish material progress, decisions, appropriate evidence and changes to the plan.
+
+Roadmap stages are intentions, not guarantees. Timing and sequence may change when legal, technical or practical checks require it.
