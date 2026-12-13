@@ -17,3 +17,7 @@
 10. Publish material progress, decisions, appropriate evidence and changes to the plan.
 
 Roadmap stages are intentions, not guarantees. Timing and sequence may change when legal, technical or practical checks require it.
+
+## Public contact
+
+smallhelpbigdreams@gmail.com

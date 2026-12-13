@@ -26,3 +26,7 @@ An independent initiative documenting transparent personal-support goals and pra
 - Secondary accent: warm gold (`#e6c98a`).
 - Typography: Manrope for display headings; DM Sans for body text, with system fallbacks.
 - Layout: responsive, mobile-first, accessible contrast, visible keyboard focus and reduced-motion support.
+
+## Public contact
+
+smallhelpbigdreams@gmail.com

@@ -30,3 +30,7 @@ The public website and core documentation are published. No payment method is ac
 
 ## Public communication
 Distinguish confirmed facts from plans and estimates. If a target, payment method or intended use changes, explain the change before inviting support. Publish only information that is safe and lawful to disclose.
+
+## Public contact
+
+smallhelpbigdreams@gmail.com

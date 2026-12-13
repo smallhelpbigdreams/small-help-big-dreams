@@ -42,6 +42,10 @@ The site is a lightweight static website hosted with GitHub Pages. It uses no pa
 
 Suggestions and improvements to the website are welcome through GitHub issues or pull requests. Code contributions do not constitute financial contributions.
 
+## Public contact
+
+`smallhelpbigdreams@gmail.com`
+
 ## Repository
 
 https://github.com/smallhelpbigdreams/small-help-big-dreams
